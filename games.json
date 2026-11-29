@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:41:27.396Z",
+ "updated": "2026-11-29T16:59:15.251Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,66 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "liiga-2027-2701485",
-   "start": "2026-11-27T15:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Lukko",
-   "away": "Jukurit",
-   "homeScore": 4,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701483",
-   "start": "2026-11-27T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "KalPa",
-   "away": "JYP",
-   "homeScore": 0,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701484",
-   "start": "2026-11-27T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "KooKoo",
-   "away": "HPK",
-   "homeScore": 1,
-   "awayScore": 4,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701488",
-   "start": "2026-11-27T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Tappara",
-   "away": "K-Espoo",
-   "homeScore": 2,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
   {
    "id": "liiga-2027-2701487",
    "start": "2026-11-27T17:30:00.000Z",
@@ -421,9 +361,9 @@
    "round": "",
    "home": "Valencia",
    "away": "Osasuna",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 1,
+   "awayScore": 1,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -436,10 +376,10 @@
    "round": "",
    "home": "TPS",
    "away": "Sport",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 4,
+   "awayScore": 2,
+   "state": "in",
+   "detail": "47'",
    "service": "MTV Katsomo"
   },
   {
@@ -451,10 +391,10 @@
    "round": "",
    "home": "Deportivo",
    "away": "FC Barcelona",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 1,
+   "awayScore": 3,
+   "state": "in",
+   "detail": "82'",
    "service": "Disney+"
   },
   {
@@ -2341,6 +2281,21 @@
    "round": "",
    "home": "Ässät",
    "away": "K-Espoo",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701560",
+   "start": "2026-12-20T13:00:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "Jokerit",
+   "away": "SaiPa",
    "homeScore": null,
    "awayScore": null,
    "state": "pre",
