@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:36:41.235Z",
+ "updated": "2026-12-04T11:05:58.602Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,111 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "espn-401936411",
-   "start": "2026-12-01T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Antequera CF",
-   "away": "Levante",
-   "homeScore": 2,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936401",
-   "start": "2026-12-01T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Reus FC Reddis",
-   "away": "Racing Santander",
-   "homeScore": 3,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936406",
-   "start": "2026-12-01T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "CD Extremadura",
-   "away": "Real Betis",
-   "homeScore": 1,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936400",
-   "start": "2026-12-01T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "CE Europa advance 4-3 on penalties",
-   "home": "CE Europa",
-   "away": "Rayo Vallecano",
-   "homeScore": 4,
-   "awayScore": 4,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936408",
-   "start": "2026-12-01T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "FC Cartagena",
-   "away": "Elche",
-   "homeScore": 4,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936397",
-   "start": "2026-12-01T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Gimnástica Torrelavega",
-   "away": "Alavés",
-   "homeScore": 0,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936399",
-   "start": "2026-12-01T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Numancia",
-   "away": "Athletic Club",
-   "homeScore": 0,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
   {
    "id": "uefa-2048425",
    "start": "2026-12-02T11:00:00.000Z",
@@ -513,8 +408,8 @@
    "away": "Osasuna",
    "homeScore": 0,
    "awayScore": 3,
-   "state": "in",
-   "detail": "78'",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -527,9 +422,9 @@
    "home": "Coria",
    "away": "Málaga",
    "homeScore": 0,
-   "awayScore": 1,
-   "state": "in",
-   "detail": "80'",
+   "awayScore": 2,
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -543,8 +438,8 @@
    "away": "Valencia",
    "homeScore": 0,
    "awayScore": 2,
-   "state": "in",
-   "detail": "76'",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -2078,6 +1973,21 @@
    "service": "Disney+"
   },
   {
+   "id": "espn-401882761",
+   "start": "2026-12-20T17:30Z",
+   "cat": "laliga",
+   "comp": "laliga",
+   "compName": "LaLiga",
+   "round": "",
+   "home": "Getafe",
+   "away": "Levante",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "Disney+"
+  },
+  {
    "id": "espn-401882763",
    "start": "2026-12-20T20:00Z",
    "cat": "laliga",
@@ -2086,21 +1996,6 @@
    "round": "",
    "home": "Deportivo",
    "away": "Real Madrid",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401882761",
-   "start": "2026-12-20T20:00Z",
-   "cat": "laliga",
-   "comp": "laliga",
-   "compName": "LaLiga",
-   "round": "",
-   "home": "Getafe",
-   "away": "Levante",
    "homeScore": null,
    "awayScore": null,
    "state": "pre",
