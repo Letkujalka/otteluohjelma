@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:40:54.019Z",
+ "updated": "2026-12-05T13:28:49.985Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -346,10 +346,10 @@
    "round": "",
    "home": "Racing Santander",
    "away": "Deportivo",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 1,
+   "awayScore": 0,
+   "state": "in",
+   "detail": "29'",
    "service": "Disney+"
   },
   {
