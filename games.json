@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:19:09.996Z",
+ "updated": "2026-12-06T13:41:12.939Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -436,10 +436,10 @@
    "round": "",
    "home": "Osasuna",
    "away": "Elche",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 1,
+   "awayScore": 0,
+   "state": "in",
+   "detail": "39'",
    "service": "Disney+"
   },
   {
