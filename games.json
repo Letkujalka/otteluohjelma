@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:56:27.790Z",
+ "updated": "2026-12-06T03:19:09.996Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,81 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "espn-401936409",
-   "start": "2026-12-03T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Atlético Paso",
-   "away": "Sevilla",
-   "homeScore": 1,
-   "awayScore": 8,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936420",
-   "start": "2026-12-03T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Real Ávila",
-   "away": "Getafe",
-   "homeScore": 1,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936418",
-   "start": "2026-12-03T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Amorebieta",
-   "away": "Osasuna",
-   "homeScore": 0,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936407",
-   "start": "2026-12-03T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Coria",
-   "away": "Málaga",
-   "homeScore": 0,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401936410",
-   "start": "2026-12-03T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Real Jaen CF",
-   "away": "Valencia",
-   "homeScore": 0,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
   {
    "id": "liiga-2027-2701504",
    "start": "2026-12-04T16:30:00.000Z",
@@ -498,8 +423,8 @@
    "away": "Celta Vigo",
    "homeScore": 4,
    "awayScore": 1,
-   "state": "in",
-   "detail": "90'",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
