@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:41:12.939Z",
+ "updated": "2026-12-06T21:57:27.572Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,81 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "liiga-2027-2701504",
-   "start": "2026-12-04T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Jukurit",
-   "away": "SaiPa",
-   "homeScore": 2,
-   "awayScore": 5,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701507",
-   "start": "2026-12-04T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Sport",
-   "away": "KalPa",
-   "homeScore": 3,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701506",
-   "start": "2026-12-04T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "TPS",
-   "away": "Ässät",
-   "homeScore": 2,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701508",
-   "start": "2026-12-04T17:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "HIFK",
-   "away": "KooKoo",
-   "homeScore": 4,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701505",
-   "start": "2026-12-04T17:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Lukko",
-   "away": "Kärpät",
-   "homeScore": 6,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
   {
    "id": "espn-401882786",
    "start": "2026-12-04T20:00Z",
@@ -436,10 +361,10 @@
    "round": "",
    "home": "Osasuna",
    "away": "Elche",
-   "homeScore": 1,
+   "homeScore": 2,
    "awayScore": 0,
-   "state": "in",
-   "detail": "39'",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -451,9 +376,9 @@
    "round": "",
    "home": "Athletic Club",
    "away": "Real Madrid",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 1,
+   "awayScore": 1,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -466,9 +391,9 @@
    "round": "",
    "home": "Getafe",
    "away": "Valencia",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 0,
+   "awayScore": 3,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -481,10 +406,10 @@
    "round": "",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 5,
+   "awayScore": 5,
+   "state": "in",
+   "detail": "90'+5'",
    "service": "Disney+"
   },
   {
