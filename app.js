@@ -5,7 +5,7 @@
    maajoukkueet) kaikki pelit; tässä ne suodatetaan suosikkien mukaan.
    Omat asetukset tallennetaan selaimen localStorageen (avain KEY). */
 
-const APP_VERSION = '5';
+const APP_VERSION = '6';
 const KEY = 'otteluohjelma.v2';
 const OLD_KEY = 'otteluohjelma.v1';
 const TZ = 'Europe/Helsinki';
@@ -157,7 +157,7 @@ function tabsHtml() {
   const all = visibleGames();
   return TABS.map(([id, label]) => {
     const n = DATA ? gamesForTab(id, all).length : 0;
-    return `<button class="tab${S.tab === id ? ' sel' : ''}" data-act="tab" data-id="${id}">${label}${n ? `<span class="count">${n}</span>` : ''}</button>`;
+    return `<button class="tab${S.tab === id ? ' sel' : ''}" data-act="tab" data-id="${id}"><span class="t-label">${label}</span><span class="count${n ? '' : ' zero'}">(${n})</span></button>`;
   }).join('');
 }
 

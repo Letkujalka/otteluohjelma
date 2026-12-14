@@ -76,8 +76,12 @@ code { background: var(--card2); padding: 1px 5px; border-radius: 5px; font-size
   display: flex; align-items: center; justify-content: center; gap: 5px;
 }
 .tab.sel { background: var(--accent); color: #fff; }
-.count { font-size: .72rem; background: var(--card2); color: var(--text); border-radius: 10px; padding: 0 6px; line-height: 1.5; }
-.tab.sel .count { background: rgba(255,255,255,.25); color: #fff; }
+/* Välilehden nimi ja pelien määrä allekkain, jotta neljä välilehteä mahtuvat riville. */
+.tab { flex-direction: column; gap: 0; line-height: 1.2; padding: 6px 2px; }
+.t-label { white-space: nowrap; }
+.count { font-size: .75rem; font-weight: 600; opacity: .8; }
+.count.zero { opacity: .45; }
+.tab.sel .count { opacity: .9; }
 
 .day { font-size: .95rem; color: var(--muted); margin: 18px 0 8px; }
 .day:first-of-type { margin-top: 4px; }
