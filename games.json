@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:41:20.590Z",
+ "updated": "2026-12-17T22:14:52.733Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -377,9 +377,9 @@
    "home": "Ilves",
    "away": "KooKoo",
    "homeScore": 0,
-   "awayScore": 0,
-   "state": "in",
-   "detail": "6'",
+   "awayScore": 3,
+   "state": "post",
+   "detail": "",
    "service": "MTV Katsomo"
   },
   {
@@ -391,10 +391,10 @@
    "round": "",
    "home": "Kärpät",
    "away": "K-Espoo",
-   "homeScore": 0,
-   "awayScore": 0,
-   "state": "in",
-   "detail": "6'",
+   "homeScore": 2,
+   "awayScore": 3,
+   "state": "post",
+   "detail": "",
    "service": "MTV Katsomo"
   },
   {
@@ -406,9 +406,9 @@
    "round": "",
    "home": "Granada",
    "away": "Athletic Club",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 0,
+   "awayScore": 6,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -421,9 +421,9 @@
    "round": "",
    "home": "Real Ávila",
    "away": "Real Madrid",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 1,
+   "awayScore": 3,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
