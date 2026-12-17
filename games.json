@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:59:16.257Z",
+ "updated": "2026-12-17T01:27:37.622Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,21 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "espn-401882772",
-   "start": "2026-12-14T20:00Z",
-   "cat": "laliga",
-   "comp": "laliga",
-   "compName": "LaLiga",
-   "round": "",
-   "home": "Espanyol",
-   "away": "Celta Vigo",
-   "homeScore": 1,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
   {
    "id": "liiga-2027-2701539",
    "start": "2026-12-15T16:30:00.000Z",
@@ -332,9 +317,9 @@
    "home": "Girona",
    "away": "Alavés",
    "homeScore": 0,
-   "awayScore": 2,
-   "state": "in",
-   "detail": "HT",
+   "awayScore": 3,
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -347,9 +332,9 @@
    "home": "Reus FC Reddis",
    "away": "Real Sociedad",
    "homeScore": 1,
-   "awayScore": 0,
-   "state": "in",
-   "detail": "HT",
+   "awayScore": 2,
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -361,9 +346,9 @@
    "round": "",
    "home": "Arosa",
    "away": "Atlético Madrid",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 0,
+   "awayScore": 5,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -376,9 +361,9 @@
    "round": "",
    "home": "Mirandés",
    "away": "Deportivo",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 1,
+   "awayScore": 2,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -391,9 +376,9 @@
    "round": "",
    "home": "Rayo Majadahonda",
    "away": "Osasuna",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 2,
+   "awayScore": 1,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
@@ -406,9 +391,9 @@
    "round": "",
    "home": "Sant Andreu",
    "away": "Valencia",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 1,
+   "awayScore": 2,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
