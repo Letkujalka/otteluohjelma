@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:14:52.733Z",
+ "updated": "2026-12-18T01:32:53.281Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,81 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "espn-401938086",
-   "start": "2026-12-15T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "CE Europa",
-   "away": "Málaga",
-   "homeScore": 1,
-   "awayScore": 0,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401938071",
-   "start": "2026-12-15T18:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Zamora CF",
-   "away": "Real Betis",
-   "homeScore": 0,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401938087",
-   "start": "2026-12-15T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "Antequera CF win 4-2 on penalties",
-   "home": "Antequera CF",
-   "away": "Villarreal",
-   "homeScore": 1,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401938072",
-   "start": "2026-12-15T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "Sevilla win 2-0 on penalties",
-   "home": "FC Cartagena",
-   "away": "Sevilla",
-   "homeScore": 1,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
-  {
-   "id": "espn-401938080",
-   "start": "2026-12-15T20:00Z",
-   "cat": "laliga",
-   "comp": "copa",
-   "compName": "Copa del Rey",
-   "round": "",
-   "home": "Real Zaragoza",
-   "away": "FC Barcelona",
-   "homeScore": 0,
-   "awayScore": 3,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
   {
    "id": "liiga-2027-2701544",
    "start": "2026-12-16T16:30:00.000Z",
@@ -1551,6 +1476,21 @@
    "state": "pre",
    "detail": "",
    "service": "MTV Katsomo"
+  },
+  {
+   "id": "espn-401882742",
+   "start": "2027-01-08T20:00Z",
+   "cat": "laliga",
+   "comp": "laliga",
+   "compName": "LaLiga",
+   "round": "",
+   "home": "Elche",
+   "away": "Getafe",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "Disney+"
   }
  ]
 }
