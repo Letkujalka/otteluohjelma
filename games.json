@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:35:11.496Z",
+ "updated": "2026-12-19T23:10:30.096Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -408,8 +408,8 @@
    "away": "Villarreal",
    "homeScore": 1,
    "awayScore": 3,
-   "state": "in",
-   "detail": "HT",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -421,9 +421,9 @@
    "round": "",
    "home": "FC Barcelona",
    "away": "Real Sociedad",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 3,
+   "awayScore": 0,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
