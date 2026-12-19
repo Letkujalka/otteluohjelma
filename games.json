@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:25:27.942Z",
+ "updated": "2026-12-19T14:19:48.267Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -316,10 +316,10 @@
    "round": "",
    "home": "Sevilla",
    "away": "Racing Santander",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
-   "detail": "",
+   "homeScore": 2,
+   "awayScore": 0,
+   "state": "in",
+   "detail": "59'",
    "service": "Disney+"
   },
   {
@@ -1566,6 +1566,36 @@
    "state": "pre",
    "detail": "",
    "service": "Disney+"
+  },
+  {
+   "id": "liiga-2027-2701611",
+   "start": "2027-01-09T13:00:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "K-Espoo",
+   "away": "Tappara",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701612",
+   "start": "2027-01-09T13:00:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "TPS",
+   "away": "SaiPa",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
   },
   {
    "id": "espn-401882744",
