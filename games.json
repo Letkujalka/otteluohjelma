@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:35:18.753Z",
+ "updated": "2026-12-20T23:41:11.937Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -361,10 +361,10 @@
    "round": "",
    "home": "Alavés",
    "away": "Elche",
-   "homeScore": 0,
+   "homeScore": 2,
    "awayScore": 0,
-   "state": "in",
-   "detail": "47'",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -376,10 +376,10 @@
    "round": "",
    "home": "Getafe",
    "away": "Levante",
-   "homeScore": 0,
+   "homeScore": 1,
    "awayScore": 0,
-   "state": "in",
-   "detail": "HT",
+   "state": "post",
+   "detail": "",
    "service": "Disney+"
   },
   {
@@ -391,9 +391,9 @@
    "round": "",
    "home": "Deportivo",
    "away": "Real Madrid",
-   "homeScore": null,
-   "awayScore": null,
-   "state": "pre",
+   "homeScore": 0,
+   "awayScore": 3,
+   "state": "post",
    "detail": "",
    "service": "Disney+"
   },
