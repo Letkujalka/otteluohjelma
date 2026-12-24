@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:29:50.726Z",
+ "updated": "2026-12-24T17:20:18.697Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -1486,6 +1486,51 @@
    "round": "",
    "home": "Ässät",
    "away": "KalPa",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701622",
+   "start": "2027-01-14T16:30:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "Kärpät",
+   "away": "Pelicans",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701618",
+   "start": "2027-01-14T16:30:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "SaiPa",
+   "away": "Ilves",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701623",
+   "start": "2027-01-14T16:30:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "Tappara",
+   "away": "Jukurit",
    "homeScore": null,
    "awayScore": null,
    "state": "pre",
