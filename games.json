@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:07:36.991Z",
+ "updated": "2026-12-24T00:29:50.726Z",
  "failed": [],
  "teams": {
   "ucl": [
@@ -157,21 +157,6 @@
   ]
  },
  "games": [
-  {
-   "id": "espn-401882765",
-   "start": "2026-12-21T20:00Z",
-   "cat": "laliga",
-   "comp": "laliga",
-   "compName": "LaLiga",
-   "round": "",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "homeScore": 2,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "Disney+"
-  },
   {
    "id": "liiga-2027-2701569",
    "start": "2026-12-26T15:00:00.000Z",
