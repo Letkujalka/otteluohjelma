@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-26T17:44:27.035Z",
- "failed": [],
+ "updated": "2026-12-26T22:01:48.682Z",
+ "failed": [
+  "veikkausliiga"
+ ],
  "teams": {
   "ucl": [
    "AEK Athens",
@@ -271,10 +273,10 @@
    "round": "",
    "home": "TPS",
    "away": "Ässät",
-   "homeScore": 4,
+   "homeScore": 5,
    "awayScore": 4,
-   "state": "in",
-   "detail": "60'",
+   "state": "post",
+   "detail": "",
    "service": "MTV Katsomo"
   },
   {
