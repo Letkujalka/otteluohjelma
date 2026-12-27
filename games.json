@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:40:38.965Z",
+ "updated": "2026-12-27T17:00:20.421Z",
  "failed": [
   "veikkausliiga"
  ],
@@ -1683,6 +1683,21 @@
    "round": "",
    "home": "Sport",
    "away": "Pelicans",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701457",
+   "start": "2027-01-17T14:00:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "HPK",
+   "away": "SaiPa",
    "homeScore": null,
    "awayScore": null,
    "state": "pre",
