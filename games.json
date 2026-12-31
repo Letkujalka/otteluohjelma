@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:43:39.582Z",
+ "updated": "2026-12-31T17:57:30.387Z",
  "failed": [
   "veikkausliiga"
  ],
@@ -159,66 +159,6 @@
   ]
  },
  "games": [
-  {
-   "id": "liiga-2027-2701577",
-   "start": "2026-12-29T15:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Ässät",
-   "away": "Jukurit",
-   "homeScore": 4,
-   "awayScore": 5,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701575",
-   "start": "2026-12-29T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "HPK",
-   "away": "TPS",
-   "homeScore": 3,
-   "awayScore": 5,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701578",
-   "start": "2026-12-29T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Jokerit",
-   "away": "K-Espoo",
-   "homeScore": 4,
-   "awayScore": 1,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
-  {
-   "id": "liiga-2027-2701576",
-   "start": "2026-12-29T16:30:00.000Z",
-   "cat": "liiga",
-   "comp": "liiga",
-   "compName": "Liiga",
-   "round": "",
-   "home": "Pelicans",
-   "away": "KalPa",
-   "homeScore": 5,
-   "awayScore": 2,
-   "state": "post",
-   "detail": "",
-   "service": "MTV Katsomo"
-  },
   {
    "id": "liiga-2027-2701579",
    "start": "2026-12-30T16:30:00.000Z",
