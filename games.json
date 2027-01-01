@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:47:44.259Z",
+ "updated": "2027-01-01T23:50:31.012Z",
  "failed": [
   "veikkausliiga"
  ],
@@ -1983,6 +1983,21 @@
    "round": "",
    "home": "Ässät",
    "away": "SaiPa",
+   "homeScore": null,
+   "awayScore": null,
+   "state": "pre",
+   "detail": "",
+   "service": "MTV Katsomo"
+  },
+  {
+   "id": "liiga-2027-2701649",
+   "start": "2027-01-22T17:30:00.000Z",
+   "cat": "liiga",
+   "comp": "liiga",
+   "compName": "Liiga",
+   "round": "",
+   "home": "Jokerit",
+   "away": "HIFK",
    "homeScore": null,
    "awayScore": null,
    "state": "pre",
